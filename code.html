@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Allied Pest Control - Homepage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Kreon:wght@300&amp;family=Open+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#155849",
+                      "on-secondary-fixed": "#001e2f",
+                      "surface-tint": "#346669",
+                      "on-surface-variant": "#404849",
+                      "primary-fixed-dim": "#9cd0d3",
+                      "outline-variant": "#c0c8c8",
+                      "on-primary-container": "#bbeef1",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#bee1ff",
+                      "primary-fixed": "#b8ecef",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#e2e3e2",
+                      "inverse-primary": "#9cd0d3",
+                      "on-background": "#191c1c",
+                      "surface-dim": "#d9dada",
+                      "surface": "#f9f9f9",
+                      "on-tertiary-fixed-variant": "#075042",
+                      "surface-container-high": "#e7e8e8",
+                      "secondary": "#40627b",
+                      "tertiary-fixed": "#afefdb",
+                      "surface-bright": "#f9f9f9",
+                      "inverse-on-surface": "#f0f1f0",
+                      "on-tertiary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#94d3c0",
+                      "outline": "#707979",
+                      "on-tertiary-container": "#b2f2de",
+                      "inverse-surface": "#2e3131",
+                      "surface-container-highest": "#e2e3e2",
+                      "surface-container-low": "#f3f4f3",
+                      "on-surface": "#191c1c",
+                      "on-secondary-container": "#42647e",
+                      "on-primary-fixed": "#002021",
+                      "on-tertiary-fixed": "#002019",
+                      "on-secondary-fixed-variant": "#274a62",
+                      "tertiary-container": "#337161",
+                      "on-secondary": "#ffffff",
+                      "primary": "#225659",
+                      "secondary-fixed": "#c9e6ff",
+                      "on-primary-fixed-variant": "#184e51",
+                      "background": "#f9f9f9",
+                      "surface-container": "#edeeee",
+                      "secondary-fixed-dim": "#a8cbe7",
+                      "on-error": "#ffffff",
+                      "primary-container": "#3c6e71",
+                      "error": "#ba1a1a",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "2.5rem",
+                      "xl": "4rem",
+                      "sm": "1rem",
+                      "md": "1.5rem",
+                      "gutter": "1.5rem",
+                      "container-max": "1280px",
+                      "xs": "0.5rem",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "title-accent": [
+                              "Kreon"
+                      ],
+                      "label-sm": [
+                              "Open Sans"
+                      ],
+                      "display-lg": [
+                              "Anton"
+                      ],
+                      "headline-md": [
+                              "Anton"
+                      ],
+                      "body-md": [
+                              "Open Sans"
+                      ],
+                      "body-lg-bold": [
+                              "Open Sans"
+                      ]
+              },
+              "fontSize": {
+                      "title-accent": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "300"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg-bold": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .shield-button {
+            border-radius: 0.75rem 0 0.75rem 0; /* Asymmetrical Shield Motif */
+        }
+        .shield-card {
+             border-radius: 0.75rem 0 0.75rem 0;
+        }
+        .bg-rust-orange {
+            background-color: #D35400; /* Matching visual description */
+        }
+        .text-rust-orange {
+            color: #D35400;
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-slate-900 docked full-width top-0 border-b-2 border-slate-200 dark:border-slate-800 flat no shadows sticky z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="bug_report" style="font-variation-settings: 'FILL' 1;">bug_report</span>
+<span class="font-anton text-2xl uppercase tracking-tight text-teal-900 dark:text-teal-50">Allied Pest Control</span>
+</div>
+<nav class="hidden md:flex gap-6 items-center">
+<a class="text-teal-700 dark:text-teal-400 font-bold border-b-2 border-teal-700 pb-1 hover:text-orange-600 dark:hover:text-orange-400 transition-colors" href="#">Services</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-orange-600 dark:hover:text-orange-400 transition-colors" href="#">Commercial</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-orange-600 dark:hover:text-orange-400 transition-colors" href="#">Residential</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-orange-600 dark:hover:text-orange-400 transition-colors" href="#">About Us</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden md:block text-slate-600 dark:text-slate-400 font-medium hover:text-orange-600 transition-colors" href="#">Login</a>
+<a class="bg-rust-orange text-white font-headline-md text-[20px] uppercase px-6 py-2 shield-button hover:translate-y-0.5 hover:translate-x-0.5 hover:shadow-[2px_2px_0px_#155849] transition-all" href="#">Get Quote</a>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative w-full bg-surface-variant pt-xl pb-xl flex items-center justify-center min-h-[716px] overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Background" class="w-full h-full object-cover opacity-30" data-alt="A bright, modern residential living room bathed in natural sunlight. The space is impeccably clean, featuring sleek, minimalist furniture, subtle earthy tones, and large windows that invite the outside in. The lighting is high-key and soft, emphasizing a sense of safety, hygiene, and ironclad integrity. The overall aesthetic is professional, approachable, and grounded in a deep teal and warm orange color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADD-xpBa5WRtxQUgqrjyojztJd48mgUc0RxJU9wVGMXoYwQC-kqewDKSnZPntAIhDhJCYijAN8Bzm73dZFQlZFkrz7a2zUPPDwM9Ii-a63tZPsKVUe5ZRaeWOoNUmGlY63Gi5HLKsBMzA4Y2zPnx1VIyf1NrbO9WOWUTm4KVz71_86I4BqCbG6DHnHKvJC1emu1EfnFXbptAJ_PNHXB5EENtWLOMHOPsoceh_8YqjD3vFrduzjoQwNX_-g957bdVM3aXv_LbKirE3v"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter text-center flex flex-col items-center">
+<h1 class="font-display-lg text-display-lg uppercase text-primary mb-6 max-w-4xl drop-shadow-sm">Pest Control with Ironclad Integrity</h1>
+<p class="font-title-accent text-title-accent text-on-surface-variant max-w-2xl mb-lg">Professional, serious, and deeply trustworthy. We protect your home and business with precision and unmatched reliability.</p>
+<a class="bg-rust-orange text-white font-headline-md text-headline-md uppercase px-8 py-4 shield-button hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[4px_4px_0px_#155849] transition-all flex items-center gap-sm" href="#">
+                Get a Free Quote
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Value Propositions -->
+<section class="py-xl bg-surface">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Value 1 -->
+<div class="bg-surface-container-lowest p-lg border border-outline-variant/30 shield-card hover:border-primary/50 transition-colors flex flex-col items-start">
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mb-md text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="shield" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase mb-sm">Reliability</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We show up on time and get the job done right the first time. Unwavering consistency you can count on.</p>
+</div>
+<!-- Value 2 -->
+<div class="bg-surface-container-lowest p-lg border border-outline-variant/30 shield-card hover:border-primary/50 transition-colors flex flex-col items-start">
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mb-md text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="my_location" style="font-variation-settings: 'FILL' 1;">my_location</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase mb-sm">Precision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Targeted treatments that solve the problem at its source. No guesswork, just efficient, measured results.</p>
+</div>
+<!-- Value 3 -->
+<div class="bg-surface-container-lowest p-lg border border-outline-variant/30 shield-card hover:border-primary/50 transition-colors flex flex-col items-start">
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mb-md text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="handshake" style="font-variation-settings: 'FILL' 1;">handshake</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase mb-sm">Trust</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Built on a foundation of ironclad integrity. We treat your property with the highest level of professional respect.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Grid) -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<h2 class="font-display-lg text-[48px] uppercase text-primary mb-sm">Our Specialized Solutions</h2>
+<p class="font-title-accent text-title-accent text-on-surface-variant max-w-2xl mx-auto">Tailored approaches for every environment, ensuring long-term protection.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-md h-[800px] md:h-[600px]">
+<!-- Residential (Large) -->
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden shield-card border border-outline-variant/20">
+<img alt="Residential Pest Control" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A meticulously manicured suburban home exterior during late afternoon. The lighting is warm and inviting, casting soft shadows across the clean, structural lines of the house. The scene conveys a sense of secure, pest-free family living, integrating the brand's industrial tactile aesthetic through solid, grounded architectural elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDupdIopV0V7VoKKI_-nTywmxSMcmamU5wFyEwCg9KXPjL4YESP_IguYr6EEYkT9G5A_15IORNzfC5appR2eBHohU-9v9uIFJynnMJZYN7tqrSpTu9hPGBzUuEHvlvvMoHjFtjLBjpA_4x0e3qIBpSFerqfIYYpxtE5cZLIAdNqKKJRRhg0egf2YibF2NlPAYr_LOfZesf-UAV-ac8gouAuM2SzvicXgRpkS42uwLEJX1xCKeWMlano65zrNdm93b3VmD6ZpORLYb54"/>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-lg">
+<h3 class="font-headline-md text-[40px] text-white uppercase mb-xs">Residential</h3>
+<p class="font-body-md text-white/90 mb-sm">Comprehensive home protection plans designed for your family's safety and peace of mind.</p>
+<a class="inline-flex items-center text-tertiary-fixed font-label-sm text-label-sm uppercase hover:underline" href="#">Explore Residential <span class="material-symbols-outlined ml-1 text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+<!-- Commercial -->
+<div class="md:col-span-2 md:row-span-1 relative group overflow-hidden shield-card border border-outline-variant/20">
+<img alt="Commercial Pest Control" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A bright, modern corporate office interior featuring sleek glass partitions and clean, minimalist desks. The lighting is crisp and even, reflecting a highly professional, industrial corporate environment. The space looks sterile yet inviting, emphasizing the ironclad integrity and reliability required for commercial pest management." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXHI9ERYL_FIK7695R1CPiruspOW5jOFBEbjVpBB8mhvAzKpuvgAByhVGdxKFbITFbyRJZlxrsdzBdj7ziaPPnKkuZ_2SvcQ0D9TEqrc5G22yb4AIOOJWvTuazlwO1Y5EePZYKchd9aNaVGfj22i-_tbZuuNSeK8F3NcXU9k1c5kDCOsbKD-5-vQk8Cn63Acv3LKTHxG5TBQuAcd5-DVhA_p0kVQYxxc_QgpZB0sy9wk2yvvm7mSghRkOypXj3igofyY_jjfuqXO2c"/>
+<div class="absolute inset-0 bg-secondary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-md">
+<h3 class="font-headline-md text-headline-md text-white uppercase mb-xs">Commercial</h3>
+<p class="font-body-md text-white/90 mb-sm">Scalable, discreet solutions for businesses and facility managers.</p>
+</div>
+</div>
+<!-- Specialty -->
+<div class="md:col-span-2 md:row-span-1 relative group overflow-hidden shield-card border border-outline-variant/20 bg-tertiary p-md flex flex-col justify-center">
+<div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=')]"></div>
+<div class="relative z-10 flex items-start gap-md">
+<div class="p-sm bg-white/10 rounded-full text-tertiary-fixed">
+<span class="material-symbols-outlined text-4xl" data-icon="science" style="font-variation-settings: 'FILL' 1;">science</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-white uppercase mb-xs">Specialty Services</h3>
+<p class="font-body-md text-white/80 mb-sm">Advanced termite control, bed bug remediation, and specialized treatments.</p>
+<button class="bg-transparent border-2 border-tertiary-fixed text-tertiary-fixed font-label-sm text-label-sm uppercase px-4 py-2 shield-button hover:bg-tertiary-fixed hover:text-tertiary transition-colors">Learn More</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof -->
+<section class="py-xl bg-primary text-white relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-rust-orange to-tertiary-fixed opacity-50"></div>
+<div class="max-w-container-max mx-auto px-gutter relative z-10 flex flex-col md:flex-row items-center gap-xl">
+<div class="md:w-1/3 flex justify-center">
+<div class="w-48 h-48 rounded-full border-4 border-tertiary-fixed overflow-hidden relative shadow-[8px_8px_0px_rgba(0,0,0,0.2)]">
+<img alt="Customer Portrait" class="w-full h-full object-cover" data-alt="A professional headshot of a confident, middle-aged male facility manager standing in an industrial warehouse setting. He wears a neat, collared shirt and has a relaxed but serious expression. The lighting is crisp, industrial white, highlighting his trustworthy demeanor against a background of soft-focus steel shelving." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmZpKjSmZ2GQmzeBo749D3sDM9I9KMPZn7ylo6pr5QEVVFW7QzdbzOJoqizUmt2APQYy2R2jlFmJTDFJiz2PCsSy5ET47HpydIn2_Igq8Wb0Sj4c-Zc6c2Y8sHNK5B6EbnPdCMb_CrlitrhXuhGr5hQZk8PbHiiGi-4ysWgse1RyMq9beGVpV5gnOB-Gd7zDXC6rT03eHhXvjuX8tefaxJIOZ7Apco46w47AmE_C2OHLKoegfRosj9v2b_QtESlNi_MPz7fEF412Id"/>
+<div class="absolute bottom-2 right-2 bg-rust-orange text-white rounded-full p-1 border-2 border-primary" title="Verified Customer">
+<span class="material-symbols-outlined text-sm" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+</div>
+<div class="md:w-2/3 text-center md:text-left">
+<span class="material-symbols-outlined text-6xl text-tertiary-fixed opacity-50 mb-sm" data-icon="format_quote" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-title-accent text-title-accent text-on-primary-container mb-md leading-relaxed">"Allied Pest Control embodies exactly what we need in a vendor: absolute reliability. They approach our facilities with an industrial precision that gives me complete confidence. Their team is professional, serious, and they simply get results."</p>
+<div class="font-body-lg-bold text-body-lg-bold text-white uppercase tracking-wider">James Harding</div>
+<div class="font-label-sm text-label-sm text-tertiary-fixed uppercase">Regional Facility Director</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-950 full-width border-t-4 border-teal-800 flat no shadows">
+<div class="w-full py-12 px-6 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto border-t border-slate-300 dark:border-slate-800">
+<div class="mb-6 md:mb-0 text-center md:text-left">
+<div class="font-anton text-xl uppercase text-teal-800 dark:text-teal-200 mb-2">Allied Pest Control</div>
+<div class="text-slate-500 dark:text-slate-400 text-sm font-body-md">© 2024 Allied Pest Control. Ironclad Integrity.</div>
+</div>
+<div class="flex gap-6">
+<a class="text-slate-500 dark:text-slate-400 font-body-md hover:text-teal-600 dark:hover:text-teal-300 underline focus:ring-2 focus:ring-teal-500 transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 font-body-md hover:text-teal-600 dark:hover:text-teal-300 underline focus:ring-2 focus:ring-teal-500 transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 font-body-md hover:text-teal-600 dark:hover:text-teal-300 underline focus:ring-2 focus:ring-teal-500 transition-colors" href="#">Contact</a>
+<a class="text-slate-500 dark:text-slate-400 font-body-md hover:text-teal-600 dark:hover:text-teal-300 underline focus:ring-2 focus:ring-teal-500 transition-colors" href="#">Careers</a>
+</div>
+</div>
+</footer>
+</body></html>

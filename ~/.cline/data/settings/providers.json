@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "lastUsedProvider": "ollama",
+  "providers": {
+    "ollama": {
+      "settings": {
+        "provider": "ollama",
+        "apiKey": "a07c05b7f53a4de186f44eab04c59489.yzgn_-n6KsDYnpZnHvvJnf5t",
+        "model": "llama3.2",
+        "baseUrl": "http://localhost:11434"
+      },
+      "updatedAt": "2026-04-29T23:18:45.515Z",
+      "tokenSource": "manual"
+    }
+  }
+}
