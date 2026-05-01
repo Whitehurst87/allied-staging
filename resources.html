@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources & Pest Control Tips | Allied Pest Control</title>
+    <meta name="description" content="Expert pest control tips, FAQs, and prep guides. Knowledge to help you identify, prevent, and manage pest issues.">
+    <meta property="og:title" content="Resources & Pest Control Tips | Allied Pest Control">
+    <meta property="og:description" content="Expert pest control tips, FAQs, and prep guides. Knowledge to help you identify, prevent, and manage pest issues.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Logos/Allied Pest_White Logo_Long.png">
+    <link rel="icon" type="image/png" href="Logos/Allied Pest__Logo_Stacked_01.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Kreon&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(10, 38, 41, 0.7), rgba(10, 38, 41, 0.7)), url('assets/images/resources-pest-control.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--on-primary);
+            padding: 6rem 0;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            margin-bottom: 1.5rem;
+            border-top-left-radius: 1rem;
+        }
+
+        .content-section {
+            padding: 5rem 0;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .service-card .date {
+            margin-bottom: 1rem;
+            display: block;
+            color: var(--on-surface-variant);
+        }
+
+        .service-card a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        /* FAQ Accordion */
+        details {
+            border-bottom: 1px solid var(--outline-variant);
+            padding: 1rem 0;
+        }
+
+        details summary {
+            font-family: 'Anton', sans-serif;
+            text-transform: uppercase;
+            font-size: 1.1rem;
+            cursor: pointer;
+            color: var(--primary);
+            list-style: none;
+        }
+
+        details[open] summary {
+            color: var(--rust-orange);
+        }
+
+        details p {
+            padding: 1rem 0 0;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .prep-guide-card {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            padding: 2.5rem;
+        }
+
+        .prep-guide-card h3 {
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .prep-guide-card ul {
+            list-style: none;
+        }
+
+        .prep-guide-card ul li {
+            margin-bottom: 0.75rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .prep-guide-card ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 6px;
+            width: 14px;
+            height: 14px;
+            background-color: var(--tertiary);
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E") no-repeat center;
+            -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E") no-repeat center;
+        }
+
+        @media (max-width: 768px) {
+            .hamburger { display: block; }
+            .nav-cta { display: none; }
+            .mobile-cta { display: list-item; }
+            .mobile-cta a { color: var(--rust-orange); font-weight: 700; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--primary);
+                flex-direction: column;
+                padding: 1.5rem;
+                gap: 1.25rem;
+                z-index: 1000;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            }
+            #nav-toggle:checked ~ .nav-links { display: flex; }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html"><img src="Logos/Allied Pest_White Logo_Long.png" alt="Allied Pest Control Logo"></a>
+                </div>
+                <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+                <label for="nav-toggle" class="hamburger" aria-hidden="true">&#9776;</label>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="has-submenu">
+                        <a href="residential.html">Residential</a>
+                        <ul class="submenu">
+                            <li><a href="residential.html">Overview</a></li>
+                            <li><a href="pest-ants.html">Ant Control</a></li>
+                            <li><a href="pest-spiders.html">Spider Control</a></li>
+                            <li><a href="pest-cockroaches.html">Cockroach Control</a></li>
+                            <li><a href="pest-rodents.html">Rodent Control</a></li>
+                            <li><a href="pest-fleas-ticks.html">Fleas &amp; Ticks</a></li>
+                            <li><a href="pest-bed-bugs.html">Bed Bug Treatment</a></li>
+                            <li><a href="pest-stinging-insects.html">Stinging Insects</a></li>
+                            <li><a href="residential-service-plans.html">Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="commercial.html">Commercial</a>
+                        <ul class="submenu">
+                            <li><a href="commercial.html">Overview</a></li>
+                            <li><a href="commercial-property-management.html">Property Management</a></li>
+                            <li><a href="commercial-restaurants.html">Restaurants &amp; Food Service</a></li>
+                            <li><a href="commercial-warehouses.html">Warehouses &amp; Manufacturing</a></li>
+                            <li><a href="commercial-hotels.html">Hotels &amp; Hospitality</a></li>
+                            <li><a href="commercial-offices.html">Offices &amp; Retail</a></li>
+                            <li><a href="commercial-service-plans.html">Custom Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="about.html">About</a>
+                        <ul class="submenu">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="team.html">Meet the Team</a></li>
+                            <li><a href="service-areas.html">Service Areas</a></li>
+                            <li><a href="certifications.html">Licenses &amp; Certifications</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="resources.html" class="active" aria-current="page">Resources</a>
+                        <ul class="submenu">
+                            <li><a href="resources-blog.html">Blog &amp; Tips</a></li>
+                            <li><a href="resources-faqs.html">FAQs</a></li>
+                            <li><a href="resources-prep.html">Prep &amp; Aftercare Guides</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="contact.html">Contact</a>
+                        <ul class="submenu">
+                            <li><a href="contact.html">Request a Free Quote</a></li>
+                            <li><a href="contact.html#schedule">Schedule Service</a></li>
+                            <li><a href="contact.html#location">Office Location &amp; Hours</a></li>
+                        </ul>
+                    </li>
+                    <li class="mobile-cta"><a href="contact.html">Request Quote &rarr;</a></li>
+                </ul>
+                <a href="contact.html" class="btn-primary shield-motif nav-cta">Request Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <p class="accent-text">Knowledge Base</p>
+            <h1>Resources & Pest Control Tips</h1>
+            <p>Expert advice and professional guides to help you identify, prevent, and manage pest issues.</p>
+        </div>
+    </section>
+
+    <section class="content-section marble-bg">
+        <div class="container">
+            <h2 style="margin-bottom: 3rem;">Latest From Our Experts</h2>
+            <div class="card-grid">
+                <div class="service-card shield-motif">
+                    <img src="https://images.unsplash.com/photo-1595273670150-db0a3d39d444?auto=format&fit=crop&q=80&w=1000" alt="Summer Pest Prevention" class="card-image">
+                    <h3>Summer Pest Prevention</h3>
+                    <p class="accent-text date">June 12, 2026</p>
+                    <p>Learn the top 5 ways to keep ants and wasps away from your outdoor living spaces this summer.</p>
+                    <a href="#">Read More →</a>
+                </div>
+                <div class="service-card shield-motif">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=1000" alt="Signs of a Rodent Problem" class="card-image">
+                    <h3>Signs of a Rodent Problem</h3>
+                    <p class="accent-text date">May 28, 2026</p>
+                    <p>Early detection is key. Discover the subtle signs that mice or rats may have entered your property.</p>
+                    <a href="#">Read More →</a>
+                </div>
+                <div class="service-card shield-motif">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=1000" alt="Eco-Friendly Pest Control" class="card-image">
+                    <h3>Eco-Friendly Pest Control</h3>
+                    <p class="accent-text date">May 15, 2026</p>
+                    <p>Understanding the balance between effective treatments and environmental responsibility.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="content-section" style="background-color: var(--surface-container-low); scroll-margin-top: 100px;">
+        <div class="container" style="max-width: 800px;">
+            <h2 style="margin-bottom: 2rem; text-align: center;">Frequently Asked Questions</h2>
+            <div class="faq-accordion">
+                <details>
+                    <summary>Are your treatments safe for pets and children?</summary>
+                    <p>Yes, we prioritize the safety of your family. Our technicians use products approved for residential use and follow strict application protocols to ensure your pets and children are protected.</p>
+                </details>
+                <details>
+                    <summary>How soon can I expect results after a treatment?</summary>
+                    <p>While many pests are eliminated immediately, some treatments take 7-10 days to reach full effectiveness as the pests interact with the barriers. We will provide specific expectations based on your service.</p>
+                </details>
+                <details>
+                    <summary>Do I need to leave my home during service?</summary>
+                    <p>For most standard residential services, you do not need to leave. For certain intensive treatments like bed bug or flea fogging, we will provide specific instructions on how long to remain outside the property.</p>
+                </details>
+                <details>
+                    <summary>How often should I have my home treated?</summary>
+                    <p>For optimal protection, we recommend a quarterly maintenance plan. This allows us to adjust treatments based on seasonal pest activity and maintain a consistent protective barrier.</p>
+                </details>
+                <details>
+                    <summary>What if the pests come back between services?</summary>
+                    <p>Our quarterly and bi-monthly plans include a satisfaction guarantee. If pests return between scheduled visits, we will come back and retreat the affected areas at no additional cost.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="prep" class="content-section" style="scroll-margin-top: 100px;">
+        <div class="container">
+            <h2 style="margin-bottom: 3rem;">Service Prep Guides</h2>
+            <div class="grid-2">
+                <div class="prep-guide-card shield-motif">
+                    <h3>Before Your Treatment</h3>
+                    <p style="margin-bottom: 1.5rem;">To ensure the most effective service, please complete the following steps before our technician arrives:</p>
+                    <ul>
+                        <li>Clear access to baseboards and corners in affected rooms.</li>
+                        <li>Ensure all pets are secured in a safe area or removed from the property.</li>
+                        <li>Cover or store all food items and kitchen utensils.</li>
+                        <li>Pick up children's toys and personal items from the floor.</li>
+                        <li>Unlock any gates or areas requiring inspection.</li>
+                    </ul>
+                </div>
+                <div class="prep-guide-card shield-motif">
+                    <h3>After Your Treatment</h3>
+                    <p style="margin-bottom: 1.5rem;">Follow these guidelines to maximize the effectiveness of the treatment and ensure safety:</p>
+                    <ul>
+                        <li>Allow all treated surfaces to dry completely before touching (approx. 1-2 hours).</li>
+                        <li>Avoid heavy cleaning or mopping near baseboards for at least 48 hours.</li>
+                        <li>Keep an eye out for increased pest activity as they are flushed out.</li>
+                        <li>Contact us if you have any questions about the products applied.</li>
+                        <li>Schedule your follow-up or maintenance visit if not already done.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="Logos/Allied Pest_White Logo_Stacked_01.png" alt="Logo" style="height: 80px; margin-bottom: 1rem;">
+                    <p style="font-size: 0.8rem; color: #aaa;">© 2026 Allied Pest Control. All rights reserved. Professional, reliable, and established.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="residential.html">Residential Services</a></li>
+                        <li><a href="commercial.html">Commercial Services</a></li>
+                        <li><a href="about.html">About Our Roots</a></li>
+                        <li><a href="service-areas.html">Service Areas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Pest Control Tips</a></li>
+                        <li><a href="resources.html#faq">FAQs</a></li>
+                        <li><a href="resources.html#prep">Prep Guides</a></li>
+                        <li><a href="#">Customer Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Request a Quote</a></li>
+                        <li><a href="contact.html">Office Hours</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="main.js"></script>
+</body>
+</html>

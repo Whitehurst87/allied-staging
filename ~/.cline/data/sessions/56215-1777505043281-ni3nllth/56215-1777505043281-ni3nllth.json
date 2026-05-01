@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "session_id": "56215-1777505043281-ni3nllth",
+  "source": "cli",
+  "pid": 42552,
+  "started_at": "2026-04-29T23:24:03.281Z",
+  "ended_at": "2026-04-29T23:24:03.783Z",
+  "exit_code": 1,
+  "status": "failed",
+  "interactive": true,
+  "provider": "ollama",
+  "model": "llama3.2",
+  "cwd": "C:\\Users\\bliss\\.cline\\worktrees\\56215\\Allied Pest Staging",
+  "workspace_root": "C:\\Users\\bliss\\.cline\\worktrees\\56215\\Allied Pest Staging",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "I want to build out the Allied Pest Control website based on the @/DESIGN.md  and @/Sitemap.png",
+  "metadata": {
+    "title": "I want to build out the Allied Pest Control website based on the @/DESIGN.md  and @/Sitemap.png"
+  },
+  "messages_path": "~\\.cline\\data\\sessions\\56215-1777505043281-ni3nllth\\56215-1777505043281-ni3nllth.messages.json"
+}

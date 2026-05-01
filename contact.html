@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Allied Pest Control</title>
+    <meta name="description" content="Get a free pest control quote. Contact Allied Pest Control to schedule an inspection or service today.">
+    <meta property="og:title" content="Contact Us | Allied Pest Control">
+    <meta property="og:description" content="Get a free pest control quote. Contact Allied Pest Control to schedule an inspection or service today.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Logos/Allied Pest_White Logo_Long.png">
+    <link rel="icon" type="image/png" href="Logos/Allied Pest__Logo_Stacked_01.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Kreon&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(10, 38, 41, 0.7), rgba(10, 38, 41, 0.7)), url('assets/images/contact-hero.png');
+            background-size: cover;
+            background-position: center;
+            color: var(--on-primary);
+            padding: 6rem 0;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        .content-section {
+            padding: 5rem 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 4rem;
+        }
+
+        .contact-form {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            padding: 3rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--on-surface-variant);
+        }
+
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid var(--outline);
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            background: var(--surface);
+        }
+
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+            outline: none;
+            border: 2px solid var(--primary);
+        }
+
+        .contact-info-card {
+            background: var(--surface-container-low);
+            padding: 3rem;
+            border: 1px solid var(--outline-variant);
+        }
+
+        .info-item {
+            margin-bottom: 2rem;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .info-item h4 {
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hamburger { display: block; }
+            .nav-cta { display: none; }
+            .mobile-cta { display: list-item; }
+            .mobile-cta a { color: var(--rust-orange); font-weight: 700; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--primary);
+                flex-direction: column;
+                padding: 1.5rem;
+                gap: 1.25rem;
+                z-index: 1000;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            }
+            #nav-toggle:checked ~ .nav-links { display: flex; }
+            .grid-2 { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html"><img src="Logos/Allied Pest_White Logo_Long.png" alt="Allied Pest Control Logo"></a>
+                </div>
+                <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+                <label for="nav-toggle" class="hamburger" aria-hidden="true">&#9776;</label>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="has-submenu">
+                        <a href="residential.html">Residential</a>
+                        <ul class="submenu">
+                            <li><a href="residential.html">Overview</a></li>
+                            <li><a href="pest-ants.html">Ant Control</a></li>
+                            <li><a href="pest-spiders.html">Spider Control</a></li>
+                            <li><a href="pest-cockroaches.html">Cockroach Control</a></li>
+                            <li><a href="pest-rodents.html">Rodent Control</a></li>
+                            <li><a href="pest-fleas-ticks.html">Fleas &amp; Ticks</a></li>
+                            <li><a href="pest-bed-bugs.html">Bed Bug Treatment</a></li>
+                            <li><a href="pest-stinging-insects.html">Stinging Insects</a></li>
+                            <li><a href="residential-service-plans.html">Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="commercial.html">Commercial</a>
+                        <ul class="submenu">
+                            <li><a href="commercial.html">Overview</a></li>
+                            <li><a href="commercial-property-management.html">Property Management</a></li>
+                            <li><a href="commercial-restaurants.html">Restaurants &amp; Food Service</a></li>
+                            <li><a href="commercial-warehouses.html">Warehouses &amp; Manufacturing</a></li>
+                            <li><a href="commercial-hotels.html">Hotels &amp; Hospitality</a></li>
+                            <li><a href="commercial-offices.html">Offices &amp; Retail</a></li>
+                            <li><a href="commercial-service-plans.html">Custom Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="about.html">About</a>
+                        <ul class="submenu">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="team.html">Meet the Team</a></li>
+                            <li><a href="service-areas.html">Service Areas</a></li>
+                            <li><a href="certifications.html">Licenses &amp; Certifications</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="resources.html">Resources</a>
+                        <ul class="submenu">
+                            <li><a href="resources-blog.html">Blog &amp; Tips</a></li>
+                            <li><a href="resources-faqs.html">FAQs</a></li>
+                            <li><a href="resources-prep.html">Prep &amp; Aftercare Guides</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="contact.html" class="active" aria-current="page">Contact</a>
+                        <ul class="submenu">
+                            <li><a href="contact.html" class="active">Request a Free Quote</a></li>
+                            <li><a href="contact.html#schedule">Schedule Service</a></li>
+                            <li><a href="contact.html#location">Office Location &amp; Hours</a></li>
+                        </ul>
+                    </li>
+                    <li class="mobile-cta"><a href="contact.html">Request Quote &rarr;</a></li>
+                </ul>
+                <a href="contact.html" class="btn-primary shield-motif nav-cta">Request Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <p class="accent-text">Get in Touch</p>
+            <h1>Contact Our Specialists</h1>
+            <p>Ready for a pest-free environment? We're standing by.</p>
+        </div>
+    </section>
+
+    <section class="content-section marble-bg">
+        <div class="container">
+            <div class="grid-2">
+                <div class="contact-form shield-motif">
+                    <h2 style="color: var(--primary); margin-bottom: 2rem;">Request a Free Quote</h2>
+                    <form>
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="(555) 000-0000">
+                        </div>
+                        <div class="form-group">
+                            <label>Service Needed</label>
+                            <select>
+                                <option>Residential Pest Control</option>
+                                <option>Commercial Pest Control</option>
+                                <option>One-Time Treatment</option>
+                                <option>Monthly/Quarterly Plan</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message / Details</label>
+                            <textarea rows="5" placeholder="Tell us about your pest problem..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary shield-motif" style="width: 100%;">Send Request</button>
+                    </form>
+                </div>
+
+                <div class="contact-info-card shield-motif">
+                    <h2 style="color: var(--primary); margin-bottom: 2rem;">Contact Information</h2>
+                    
+                    <div class="info-item">
+                        <svg class="service-icon" style="width: 24px; height: 24px; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <div>
+                            <h4>Office Location</h4>
+                            <p>123 Industrial Way<br>Pest City, PC 12345</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <svg class="service-icon" style="width: 24px; height: 24px; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <div>
+                            <h4>Direct Line</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <svg class="service-icon" style="width: 24px; height: 24px; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@alliedpest.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <svg class="service-icon" style="width: 24px; height: 24px; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <p>Mon - Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 2:00 PM<br>Sun: Closed</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 3rem; padding: 2rem; background: white; border: 1px solid var(--outline-variant);" class="shield-motif">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem;">Emergency Service</h3>
+                        <p>Dealing with an urgent infestation? Call our emergency line for immediate dispatch.</p>
+                        <a href="tel:5551234567" class="btn-primary shield-motif" style="margin-top: 1rem;">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="Logos/Allied Pest_White Logo_Stacked_01.png" alt="Logo" style="height: 80px; margin-bottom: 1rem;">
+                    <p style="font-size: 0.8rem; color: #aaa;">© 2026 Allied Pest Control. All rights reserved. Professional, reliable, and established.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="residential.html">Residential Services</a></li>
+                        <li><a href="commercial.html">Commercial Services</a></li>
+                        <li><a href="about.html">About Our Roots</a></li>
+                        <li><a href="service-areas.html">Service Areas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Pest Control Tips</a></li>
+                        <li><a href="resources.html#faq">FAQs</a></li>
+                        <li><a href="resources.html#prep">Prep Guides</a></li>
+                        <li><a href="#">Customer Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>About Allied</h4>
+                    <ul>
+                        <li><a href="team.html">Meet the Team</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Request a Quote</a></li>
+                        <li><a href="contact.html">Office Hours</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="main.js"></script>
+</body>
+</html>

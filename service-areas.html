@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Service Areas | Allied Pest Control</title>
+    <meta name="description" content="Allied Pest Control proudly serves the Central Valley from Visalia to Bakersfield with rapid response and local expertise.">
+    <meta property="og:title" content="Our Service Areas | Allied Pest Control">
+    <meta property="og:description" content="Allied Pest Control proudly serves the Central Valley from Visalia to Bakersfield with rapid response and local expertise.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Logos/Allied Pest_White Logo_Long.png">
+    <link rel="icon" type="image/png" href="Logos/Allied Pest__Logo_Stacked_01.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Kreon&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(10, 38, 41, 0.7), rgba(10, 38, 41, 0.7)), url('assets/images/service-areas-page.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--on-primary);
+            padding: 6rem 0;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        .content-section {
+            padding: 5rem 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .map-placeholder {
+            background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), url('assets/images/marble-texture.jpg');
+            background-size: cover;
+            background-position: center;
+            border: 1px solid var(--outline-variant);
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-family: 'Kreon', serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            text-align: center;
+            padding: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1rem;
+        }
+
+        .city-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+
+        .city-pill {
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 0.4rem 1.2rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-family: 'Open Sans', sans-serif;
+            display: inline-block;
+            transition: all 0.2s;
+        }
+
+        .city-pill:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .cta-strip {
+            background-color: var(--primary);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        footer {
+            background-color: var(--secondary);
+            color: white;
+            padding: 3rem 0;
+            margin-top: 0;
+        }
+
+        @media (max-width: 768px) {
+            .hamburger { display: block; }
+            .nav-cta { display: none; }
+            .mobile-cta { display: list-item; }
+            .mobile-cta a { color: var(--rust-orange); font-weight: 700; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--primary);
+                flex-direction: column;
+                padding: 1.5rem;
+                gap: 1.25rem;
+                z-index: 1000;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            }
+            #nav-toggle:checked ~ .nav-links { display: flex; }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html"><img src="Logos/Allied Pest_White Logo_Long.png" alt="Allied Pest Control Logo"></a>
+                </div>
+                <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+                <label for="nav-toggle" class="hamburger" aria-hidden="true">&#9776;</label>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="has-submenu">
+                        <a href="residential.html">Residential</a>
+                        <ul class="submenu">
+                            <li><a href="residential.html">Overview</a></li>
+                            <li><a href="pest-ants.html">Ant Control</a></li>
+                            <li><a href="pest-spiders.html">Spider Control</a></li>
+                            <li><a href="pest-cockroaches.html">Cockroach Control</a></li>
+                            <li><a href="pest-rodents.html">Rodent Control</a></li>
+                            <li><a href="pest-fleas-ticks.html">Fleas &amp; Ticks</a></li>
+                            <li><a href="pest-bed-bugs.html">Bed Bug Treatment</a></li>
+                            <li><a href="pest-stinging-insects.html">Stinging Insects</a></li>
+                            <li><a href="residential-service-plans.html">Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="commercial.html">Commercial</a>
+                        <ul class="submenu">
+                            <li><a href="commercial.html">Overview</a></li>
+                            <li><a href="commercial-property-management.html">Property Management</a></li>
+                            <li><a href="commercial-restaurants.html">Restaurants &amp; Food Service</a></li>
+                            <li><a href="commercial-warehouses.html">Warehouses &amp; Manufacturing</a></li>
+                            <li><a href="commercial-hotels.html">Hotels &amp; Hospitality</a></li>
+                            <li><a href="commercial-offices.html">Offices &amp; Retail</a></li>
+                            <li><a href="commercial-service-plans.html">Custom Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="about.html" class="active" aria-current="page">About</a>
+                        <ul class="submenu">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="team.html">Meet the Team</a></li>
+                            <li><a href="service-areas.html" class="active">Service Areas</a></li>
+                            <li><a href="certifications.html">Licenses &amp; Certifications</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="resources.html">Resources</a>
+                        <ul class="submenu">
+                            <li><a href="resources-blog.html">Blog &amp; Tips</a></li>
+                            <li><a href="resources-faqs.html">FAQs</a></li>
+                            <li><a href="resources-prep.html">Prep &amp; Aftercare Guides</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="contact.html">Contact</a>
+                        <ul class="submenu">
+                            <li><a href="contact.html">Request a Free Quote</a></li>
+                            <li><a href="contact.html#schedule">Schedule Service</a></li>
+                            <li><a href="contact.html#location">Office Location &amp; Hours</a></li>
+                        </ul>
+                    </li>
+                    <li class="mobile-cta"><a href="contact.html">Request Quote &rarr;</a></li>
+                </ul>
+                <a href="contact.html" class="btn-primary shield-motif nav-cta">Request Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <p class="accent-text">Where We Operate</p>
+            <h1>Our Service Areas</h1>
+            <p>Providing professional pest management across the region with rapid response times and local expertise.</p>
+        </div>
+    </section>
+
+    <section class="content-section marble-bg">
+        <div class="container">
+            <div class="grid-2">
+                <div>
+                    <h2 style="margin-bottom: 1.5rem;">Proudly Serving the Central Valley</h2>
+                    <p style="margin-bottom: 1.5rem;">Allied Pest Control has deep roots in the community. Our technicians live and work in the Visalia and Bakersfield areas, giving them a unique understanding of the specific pest pressures and seasonal cycles of the Central Valley.</p>
+                    <p>Whether you're in the heart of the city or in the surrounding agricultural counties, our fleet is equipped to reach you quickly and provide the industrial-grade protection your property deserves.</p>
+                </div>
+                <div class="map-container" style="height: 400px; border: 1px solid var(--outline-variant);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d819584.8143248386!2d-119.78913985!3d35.8450146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809460596395e80b%3A0xc3f124c6e917d23a!2sCentral%20Valley%2C%20CA!5e0!3m2!1sen!2sus!4v1714494443911!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background-color: var(--surface-container-low);">
+        <div class="container">
+            <h2 style="margin-bottom: 3rem; text-align: center;">Cities & Counties We Serve</h2>
+            <div class="city-grid">
+                <!-- Central Valley Cities -->
+                <a href="#" class="city-pill">Visalia</a>
+                <a href="#" class="city-pill">Bakersfield</a>
+                <a href="#" class="city-pill">Tulare</a>
+                <a href="#" class="city-pill">Porterville</a>
+                <a href="#" class="city-pill">Delano</a>
+                <a href="#" class="city-pill">Wasco</a>
+                <a href="#" class="city-pill">Shafter</a>
+                <a href="#" class="city-pill">Oildale</a>
+                <a href="#" class="city-pill">Corcoran</a>
+                <a href="#" class="city-pill">Lindsay</a>
+                <a href="#" class="city-pill">Exeter</a>
+                <a href="#" class="city-pill">Farmersville</a>
+                <a href="#" class="city-pill">McFarland</a>
+                <a href="#" class="city-pill">Arvin</a>
+                <a href="#" class="city-pill">Taft</a>
+                <a href="#" class="city-pill">Tulare County</a>
+                <a href="#" class="city-pill">Kern County</a>
+                <a href="#" class="city-pill">Kings County</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-strip">
+        <div class="container">
+            <h2 style="margin-bottom: 1rem;">Not in the list?</h2>
+            <p class="accent-text" style="margin-bottom: 2rem; font-size: 1.2rem;">Don't see your city? We may still service your area — ask us.</p>
+            <a href="contact.html" class="btn-primary shield-motif" style="background-color: var(--rust-orange); border: 2px solid var(--rust-orange);">Check Availability</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="Logos/Allied Pest_White Logo_Stacked_01.png" alt="Logo" style="height: 80px; margin-bottom: 1rem;">
+                    <p style="font-size: 0.8rem; color: #aaa;">© 2026 Allied Pest Control. All rights reserved. Professional, reliable, and established.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="residential.html">Residential Services</a></li>
+                        <li><a href="commercial.html">Commercial Services</a></li>
+                        <li><a href="about.html">About Our Roots</a></li>
+                        <li><a href="service-areas.html">Service Areas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Pest Control Tips</a></li>
+                        <li><a href="resources.html#faq">FAQs</a></li>
+                        <li><a href="resources.html#prep">Prep Guides</a></li>
+                        <li><a href="#">Customer Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Request a Quote</a></li>
+                        <li><a href="contact.html">Office Hours</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="main.js"></script>
+</body>
+</html>

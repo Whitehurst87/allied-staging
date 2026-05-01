@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pest Control Blog & Tips | Allied Pest Control</title>
+    <meta name="description" content="Expert pest control tips, seasonal advice, and the latest news from Allied Pest Control's licensed technicians.">
+    <meta property="og:title" content="Pest Control Blog & Tips | Allied Pest Control">
+    <meta property="og:description" content="Expert pest control tips, seasonal advice, and the latest news from Allied Pest Control's technicians.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Logos/Allied Pest_White Logo_Long.png">
+    <link rel="icon" type="image/png" href="Logos/Allied Pest__Logo_Stacked_01.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Kreon&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="commercial-page.css">
+    <style>
+        /* Featured article */
+        .featured-article {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            margin-top: 2rem;
+            overflow: hidden;
+        }
+
+        .featured-article-image {
+            background: linear-gradient(135deg, var(--primary), var(--tertiary));
+            min-height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: 'Anton', sans-serif;
+            font-size: 1.5rem;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .featured-article-body {
+            padding: 2.5rem;
+        }
+
+        .featured-article-body .tag {
+            display: inline-block;
+            background: var(--rust-orange);
+            color: white;
+            font-family: 'Anton', sans-serif;
+            font-size: 0.8rem;
+            padding: 0.25rem 0.75rem;
+            margin-bottom: 1rem;
+            letter-spacing: 0.05em;
+        }
+
+        .featured-article-body h3 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .meta-line {
+            font-family: 'Kreon', serif;
+            font-style: italic;
+            color: var(--on-surface-variant);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .featured-article { grid-template-columns: 1fr; }
+        }
+
+        /* Filter bar */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .filter-chip {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            color: var(--on-surface);
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 0.5rem 1.25rem;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .filter-chip:hover,
+        .filter-chip.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        /* Post grid */
+        .post-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .post-card {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            display: block;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s;
+            overflow: hidden;
+        }
+
+        .post-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .post-thumb {
+            background: var(--surface-container-low);
+            height: 160px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            border-bottom: 5px solid var(--primary);
+        }
+
+        .post-thumb svg {
+            width: 56px;
+            height: 56px;
+            stroke: var(--primary);
+            stroke-width: 1.5;
+            fill: none;
+        }
+
+        .post-body {
+            padding: 1.5rem;
+        }
+
+        .post-body .tag {
+            display: inline-block;
+            background: var(--surface-container-low);
+            color: var(--primary);
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.75rem;
+            padding: 0.2rem 0.6rem;
+            margin-bottom: 0.75rem;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        .post-body h3 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .post-body p {
+            font-size: 0.95rem;
+            color: var(--on-surface-variant);
+            margin-bottom: 1rem;
+        }
+
+        .post-body .read-more {
+            color: var(--rust-orange);
+            font-family: 'Anton', sans-serif;
+            font-size: 0.9rem;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: var(--primary);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter p {
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .newsletter form {
+            display: flex;
+            gap: 0.5rem;
+            max-width: 500px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .newsletter input[type="email"] {
+            flex: 1 1 280px;
+            padding: 0.85rem 1rem;
+            border: none;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html"><img src="Logos/Allied Pest_White Logo_Long.png" alt="Allied Pest Control Logo"></a>
+                </div>
+                <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+                <label for="nav-toggle" class="hamburger" aria-hidden="true">&#9776;</label>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="has-submenu">
+                        <a href="residential.html">Residential</a>
+                        <ul class="submenu">
+                            <li><a href="residential.html">Overview</a></li>
+                            <li><a href="pest-ants.html">Ant Control</a></li>
+                            <li><a href="pest-spiders.html">Spider Control</a></li>
+                            <li><a href="pest-cockroaches.html">Cockroach Control</a></li>
+                            <li><a href="pest-rodents.html">Rodent Control</a></li>
+                            <li><a href="pest-fleas-ticks.html">Fleas &amp; Ticks</a></li>
+                            <li><a href="pest-bed-bugs.html">Bed Bug Treatment</a></li>
+                            <li><a href="pest-stinging-insects.html">Stinging Insects</a></li>
+                            <li><a href="residential-service-plans.html">Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="commercial.html">Commercial</a>
+                        <ul class="submenu">
+                            <li><a href="commercial.html">Overview</a></li>
+                            <li><a href="commercial-property-management.html">Property Management</a></li>
+                            <li><a href="commercial-restaurants.html">Restaurants &amp; Food Service</a></li>
+                            <li><a href="commercial-warehouses.html">Warehouses &amp; Manufacturing</a></li>
+                            <li><a href="commercial-hotels.html">Hotels &amp; Hospitality</a></li>
+                            <li><a href="commercial-offices.html">Offices &amp; Retail</a></li>
+                            <li><a href="commercial-service-plans.html">Custom Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="about.html">About</a>
+                        <ul class="submenu">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="team.html">Meet the Team</a></li>
+                            <li><a href="service-areas.html">Service Areas</a></li>
+                            <li><a href="certifications.html">Licenses &amp; Certifications</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="resources.html" class="active" aria-current="page">Resources</a>
+                        <ul class="submenu">
+                            <li><a href="resources-blog.html" class="active">Blog &amp; Tips</a></li>
+                            <li><a href="resources-faqs.html">FAQs</a></li>
+                            <li><a href="resources-prep.html">Prep &amp; Aftercare Guides</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="contact.html">Contact</a>
+                        <ul class="submenu">
+                            <li><a href="contact.html">Request a Free Quote</a></li>
+                            <li><a href="contact.html#schedule">Schedule Service</a></li>
+                            <li><a href="contact.html#location">Office Location &amp; Hours</a></li>
+                        </ul>
+                    </li>
+                    <li class="mobile-cta"><a href="contact.html">Request Quote &rarr;</a></li>
+                </ul>
+                <a href="contact.html" class="btn-primary shield-motif nav-cta">Request Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: linear-gradient(rgba(10, 38, 41, 0.78), rgba(10, 38, 41, 0.78)), url('assets/images/blog-page.jpg');">
+        <div class="container">
+            <p class="accent-text">Pest Control Tips &amp; News</p>
+            <h1>The Allied Pest Blog</h1>
+            <p>Field-tested advice, seasonal pest alerts, and behind-the-scenes insights from our licensed technicians.</p>
+        </div>
+    </section>
+
+    <section class="content-section marble-bg">
+        <div class="container">
+            <h2 style="font-size: 2rem; color: var(--primary); margin-bottom: 0.5rem;">Featured This Month</h2>
+            <p class="accent-text">The most-read article from our team this month.</p>
+
+            <article class="featured-article shield-motif">
+                <div class="featured-article-image">
+                    Fall Pest-Proofing<br>Field Guide
+                </div>
+                <div class="featured-article-body">
+                    <span class="tag">Seasonal Tips</span>
+                    <h3>The Complete Fall Pest-Proofing Guide for Homeowners</h3>
+                    <p class="meta-line">By the Allied Pest Team · 12 min read</p>
+                    <p>As temperatures drop, mice, rats, spiders, and overwintering insects start looking for warm places to spend the winter — and your home is the prime target. In this guide, we walk through the 14-point exclusion checklist our technicians use on every fall service visit.</p>
+                    <a href="#" class="btn-primary shield-motif" style="font-size: 1rem; padding: 0.65rem 1.25rem;">Read the Full Guide</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="content-section" style="background-color: var(--surface-container-low); padding-top: 3rem;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; color: var(--primary); margin-bottom: 0.5rem;">Recent Articles</h2>
+            <p style="text-align: center; font-family: 'Kreon', serif; margin-bottom: 1rem;">Browse by category or jump into the latest posts.</p>
+
+            <div class="filter-bar">
+                <a href="#" class="filter-chip active">All</a>
+                <a href="#" class="filter-chip">Seasonal Tips</a>
+                <a href="#" class="filter-chip">Pest ID</a>
+                <a href="#" class="filter-chip">DIY vs. Pro</a>
+                <a href="#" class="filter-chip">Commercial</a>
+                <a href="#" class="filter-chip">Company News</a>
+            </div>
+
+            <div class="post-grid">
+                <a href="#" class="post-card shield-motif">
+                    <div class="post-thumb">
+                        <svg viewBox="0 0 24 24"><path d="M10 5a2 2 0 1 1 4 0c.5 0 1 .5 1 1v2c1.1 0 2 .9 2 2v4a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-4c0-1.1.9-2 2-2V6c0-.5.5-1 1-1Z"/><path d="M15 16h1a2 2 0 0 1 2 2v1"/><path d="M8 16H7a2 2 0 0 0-2 2v1"/></svg>
+                    </div>
+                    <div class="post-body">
+                        <span class="tag">Seasonal Tips</span>
+                        <h3>5 Signs You Have Mice in Your Walls</h3>
+                        <p>Scratching at night, droppings under the sink — here's how to know for sure.</p>
+                        <span class="read-more">READ MORE &rarr;</span>
+                    </div>
+                </a>
+                <a href="#" class="post-card shield-motif">
+                    <div class="post-thumb">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 9v-4"/><path d="M12 15v4"/><path d="M15 12h4"/><path d="M9 12h-4"/><path d="M14.1 14.1l2.9 2.9"/><path d="M9.9 9.9l-2.9-2.9"/><path d="M14.1 9.9l2.9-2.9"/><path d="M9.9 14.1l-2.9 2.9"/></svg>
+                    </div>
+                    <div class="post-body">
+                        <span class="tag">Pest ID</span>
+                        <h3>Brown Recluse vs. Wolf Spider — How to Tell the Difference</h3>
+                        <p>One is medically significant. The other is harmless. Here's the giveaway.</p>
+                        <span class="read-more">READ MORE &rarr;</span>
+                    </div>
+                </a>
+                <a href="#" class="post-card shield-motif">
+                    <div class="post-thumb">
+                        <svg viewBox="0 0 24 24"><ellipse cx="12" cy="13" rx="5" ry="7"/><path d="M12 6V3"/><path d="M8 8L5 5"/><path d="M16 8l3-3"/></svg>
+                    </div>
+                    <div class="post-body">
+                        <span class="tag">DIY vs. Pro</span>
+                        <h3>Why Store-Bought Roach Sprays Make Infestations Worse</h3>
+                        <p>The science behind why DIY treatments scatter colonies instead of killing them.</p>
+                        <span class="read-more">READ MORE &rarr;</span>
+                    </div>
+                </a>
+                <a href="#" class="post-card shield-motif">
+                    <div class="post-thumb">
+                        <svg viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M7 7v10"/><path d="M17 7v10"/><circle cx="12" cy="12" r="3"/></svg>
+                    </div>
+                    <div class="post-body">
+                        <span class="tag">Pest ID</span>
+                        <h3>Carpenter Ants vs. Termites: Which One Is Worse?</h3>
+                        <p>They both eat your house. Here's how to know which one you're dealing with.</p>
+                        <span class="read-more">READ MORE &rarr;</span>
+                    </div>
+                </a>
+                <a href="#" class="post-card shield-motif">
+                    <div class="post-thumb">
+                        <svg viewBox="0 0 24 24"><path d="m15.5 12.5-3 3-5-5 3-3 5 5Z"/><path d="m12 15c-1 1-3.1 3-5 5l-2 2"/></svg>
+                    </div>
+                    <div class="post-body">
+                        <span class="tag">Seasonal Tips</span>
+                        <h3>When to Worry About a Wasp Nest (and When to Leave It Alone)</h3>
+                        <p>Not every nest needs to come down — but these three types do, immediately.</p>
+                        <span class="read-more">READ MORE &rarr;</span>
+                    </div>
+                </a>
+                <a href="#" class="post-card shield-motif">
+                    <div class="post-thumb">
+                        <svg viewBox="0 0 24 24"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z"/><path d="M3 9V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/></svg>
+                    </div>
+                    <div class="post-body">
+                        <span class="tag">Commercial</span>
+                        <h3>Restaurant Pest Control: What Inspectors Are Really Looking For</h3>
+                        <p>A health-inspector-eye-view of the kitchen, plus the 6 fixes that score every time.</p>
+                        <span class="read-more">READ MORE &rarr;</span>
+                    </div>
+                </a>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#" class="btn-secondary shield-motif">Load More Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>Get Pest Tips In Your Inbox</h2>
+            <p>One short, useful email each month — seasonal alerts, prevention tips, and homeowner advice from our licensed technicians. No spam, no upsells.</p>
+            <form action="#" method="post" onsubmit="event.preventDefault();">
+                <label for="newsletter-email" style="position: absolute; left: -9999px;">Email address</label>
+                <input id="newsletter-email" type="email" placeholder="you@example.com" required>
+                <button type="submit" class="btn-primary shield-motif" style="font-size: 1rem; padding: 0.85rem 1.5rem;">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="cta-strip">
+        <div class="container">
+            <h2>Need More Than Tips? We're Here to Help.</h2>
+            <div class="cta-btns">
+                <a href="contact.html" class="btn-primary shield-motif">Request a Free Quote</a>
+                <a href="resources.html" class="btn-secondary shield-motif">Back to Resources</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="Logos/Allied Pest_White Logo_Stacked_01.png" alt="Logo" style="height: 80px; margin-bottom: 1rem;">
+                    <p style="font-size: 0.8rem; color: #aaa;">© 2026 Allied Pest Control. All rights reserved. Professional, reliable, and established.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="residential.html">Residential Services</a></li>
+                        <li><a href="commercial.html">Commercial Services</a></li>
+                        <li><a href="about.html">About Our Roots</a></li>
+                        <li><a href="service-areas.html">Service Areas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Pest Control Tips</a></li>
+                        <li><a href="resources-faqs.html">FAQs</a></li>
+                        <li><a href="resources-prep.html">Prep Guides</a></li>
+                        <li><a href="#">Customer Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>About Allied</h4>
+                    <ul>
+                        <li><a href="team.html">Meet the Team</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Request a Quote</a></li>
+                        <li><a href="contact.html">Office Hours</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="main.js"></script>
+</body>
+</html>

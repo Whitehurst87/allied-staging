@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Our Team | Allied Pest Control</title>
+    <meta name="description" content="Meet the licensed, certified professionals behind Allied Pest Control's industrial-grade precision and reliable service.">
+    <meta property="og:title" content="Meet Our Team | Allied Pest Control">
+    <meta property="og:description" content="Meet the licensed, certified professionals behind Allied Pest Control's industrial-grade precision and reliable service.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Logos/Allied Pest_White Logo_Long.png">
+    <link rel="icon" type="image/png" href="Logos/Allied Pest__Logo_Stacked_01.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Kreon&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(10, 38, 41, 0.7), rgba(10, 38, 41, 0.7)), url('assets/images/team-page.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--on-primary);
+            padding: 6rem 0;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        .content-section {
+            padding: 5rem 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .tech-photo {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            margin-bottom: 1.5rem;
+            border-top-left-radius: 1rem;
+        }
+
+        .technician-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .tech-card {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .tech-card .tech-photo {
+            margin-bottom: 1.5rem;
+        }
+
+        .tech-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .tech-card .title {
+            display: block;
+            margin-bottom: 1rem;
+            color: var(--on-surface-variant);
+        }
+
+        .cert-chip {
+            background: var(--tertiary);
+            color: white;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.75rem;
+            padding: 0.2rem 0.8rem;
+            border-radius: 9999px;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hamburger { display: block; }
+            .nav-cta { display: none; }
+            .mobile-cta { display: list-item; }
+            .mobile-cta a { color: var(--rust-orange); font-weight: 700; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--primary);
+                flex-direction: column;
+                padding: 1.5rem;
+                gap: 1.25rem;
+                z-index: 1000;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            }
+            #nav-toggle:checked ~ .nav-links { display: flex; }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html"><img src="Logos/Allied Pest_White Logo_Long.png" alt="Allied Pest Control Logo"></a>
+                </div>
+                <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+                <label for="nav-toggle" class="hamburger" aria-hidden="true">&#9776;</label>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="has-submenu">
+                        <a href="residential.html">Residential</a>
+                        <ul class="submenu">
+                            <li><a href="residential.html">Overview</a></li>
+                            <li><a href="pest-ants.html">Ant Control</a></li>
+                            <li><a href="pest-spiders.html">Spider Control</a></li>
+                            <li><a href="pest-cockroaches.html">Cockroach Control</a></li>
+                            <li><a href="pest-rodents.html">Rodent Control</a></li>
+                            <li><a href="pest-fleas-ticks.html">Fleas &amp; Ticks</a></li>
+                            <li><a href="pest-bed-bugs.html">Bed Bug Treatment</a></li>
+                            <li><a href="pest-stinging-insects.html">Stinging Insects</a></li>
+                            <li><a href="residential-service-plans.html">Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="commercial.html">Commercial</a>
+                        <ul class="submenu">
+                            <li><a href="commercial.html">Overview</a></li>
+                            <li><a href="commercial-property-management.html">Property Management</a></li>
+                            <li><a href="commercial-restaurants.html">Restaurants &amp; Food Service</a></li>
+                            <li><a href="commercial-warehouses.html">Warehouses &amp; Manufacturing</a></li>
+                            <li><a href="commercial-hotels.html">Hotels &amp; Hospitality</a></li>
+                            <li><a href="commercial-offices.html">Offices &amp; Retail</a></li>
+                            <li><a href="commercial-service-plans.html">Custom Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="about.html" class="active" aria-current="page">About</a>
+                        <ul class="submenu">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="team.html" class="active">Meet the Team</a></li>
+                            <li><a href="service-areas.html">Service Areas</a></li>
+                            <li><a href="certifications.html">Licenses &amp; Certifications</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="resources.html">Resources</a>
+                        <ul class="submenu">
+                            <li><a href="resources-blog.html">Blog &amp; Tips</a></li>
+                            <li><a href="resources-faqs.html">FAQs</a></li>
+                            <li><a href="resources-prep.html">Prep &amp; Aftercare Guides</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="contact.html">Contact</a>
+                        <ul class="submenu">
+                            <li><a href="contact.html">Request a Free Quote</a></li>
+                            <li><a href="contact.html#schedule">Schedule Service</a></li>
+                            <li><a href="contact.html#location">Office Location &amp; Hours</a></li>
+                        </ul>
+                    </li>
+                    <li class="mobile-cta"><a href="contact.html">Request Quote &rarr;</a></li>
+                </ul>
+                <a href="contact.html" class="btn-primary shield-motif nav-cta">Request Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <p class="accent-text">The People Behind the Precision</p>
+            <h1>Meet Our Team</h1>
+            <p>Dedicated professionals committed to protecting your property with industrial expertise and local care.</p>
+        </div>
+    </section>
+
+    <section class="content-section marble-bg">
+        <div class="container">
+            <div class="grid-2">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=1000&h=1333" alt="Marcus Thorne" class="tech-photo" style="max-width: 500px; margin: 0 auto; display: block;">
+                <div>
+                    <p class="accent-text" style="font-size: 1.5rem; margin-bottom: 0.5rem;">Founder & Lead Strategist</p>
+                    <h2 style="font-size: 3rem; margin-bottom: 1.5rem; color: var(--primary);">Marcus Thorne</h2>
+                    <p style="margin-bottom: 1.5rem;">With over 25 years in the industrial pest management sector, Marcus founded Allied Pest Control on the principles of transparency and mechanical precision. His vision was to bring commercial-grade technology to the residential market.</p>
+                    <p>Marcus personally oversees all customized service audits and ensures that every technician on the team adheres to the "Allied Standard" of excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background-color: var(--surface-container-low);">
+        <div class="container">
+            <h2 style="margin-bottom: 3rem; text-align: center;">Our Certified Technicians</h2>
+            <div class="technician-grid">
+                <div class="tech-card shield-motif">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=1000&h=1333" alt="Sarah Jenkins" class="tech-photo">
+                    <span class="cert-chip">State Licensed</span>
+                    <h3>Sarah Jenkins</h3>
+                    <span class="accent-text title">Senior Technician</span>
+                    <p>Sarah specializes in structural exclusion and rodent management for both residential and commercial properties.</p>
+                </div>
+                <div class="tech-card shield-motif">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=1000&h=1333" alt="Robert Vance" class="tech-photo">
+                    <span class="cert-chip">Master Applicator</span>
+                    <h3>Robert Vance</h3>
+                    <span class="accent-text title">Pest Specialist</span>
+                    <p>Robert is our lead specialist for stinging insects and wood-destroying organisms, with 15 years of field experience.</p>
+                </div>
+                <div class="tech-card shield-motif">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=1000&h=1333" alt="David Chen" class="tech-photo">
+                    <span class="cert-chip">Bed Bug Expert</span>
+                    <h3>David Chen</h3>
+                    <span class="accent-text title">Service Technician</span>
+                    <p>David leads our high-intensity bed bug eradication teams, utilizing the latest thermal and chemical technologies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="Logos/Allied Pest_White Logo_Stacked_01.png" alt="Logo" style="height: 80px; margin-bottom: 1rem;">
+                    <p style="font-size: 0.8rem; color: #aaa;">© 2026 Allied Pest Control. All rights reserved. Professional, reliable, and established.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="residential.html">Residential Services</a></li>
+                        <li><a href="commercial.html">Commercial Services</a></li>
+                        <li><a href="about.html">About Our Roots</a></li>
+                        <li><a href="service-areas.html">Service Areas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Pest Control Tips</a></li>
+                        <li><a href="resources.html#faq">FAQs</a></li>
+                        <li><a href="resources.html#prep">Prep Guides</a></li>
+                        <li><a href="#">Customer Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Request a Quote</a></li>
+                        <li><a href="contact.html">Office Hours</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="main.js"></script>
+</body>
+</html>

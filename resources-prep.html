@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Prep & Aftercare Guides | Allied Pest Control</title>
+    <meta name="description" content="Step-by-step guides for preparing your home or business for pest control treatment and what to do afterward to maximize results.">
+    <meta property="og:title" content="Service Prep & Aftercare Guides | Allied Pest Control">
+    <meta property="og:description" content="Step-by-step guides for preparing for pest treatment and aftercare to maximize results.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Logos/Allied Pest_White Logo_Long.png">
+    <link rel="icon" type="image/png" href="Logos/Allied Pest__Logo_Stacked_01.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Kreon&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="commercial-page.css">
+    <style>
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .checklist-card {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            padding: 2rem;
+            position: relative;
+        }
+
+        .checklist-card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 5px;
+            background: var(--primary);
+        }
+
+        .checklist-card.aftercare::before {
+            background: var(--rust-orange);
+        }
+
+        .checklist-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .checklist-card.aftercare h3 {
+            color: var(--rust-orange);
+        }
+
+        .checklist-card .subtitle {
+            font-family: 'Kreon', serif;
+            font-style: italic;
+            color: var(--on-surface-variant);
+            margin-bottom: 1.5rem;
+        }
+
+        .checklist-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .checklist-card ul li {
+            padding: 0.6rem 0 0.6rem 2rem;
+            position: relative;
+            border-bottom: 1px dashed var(--outline-variant);
+            font-size: 0.95rem;
+        }
+
+        .checklist-card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .checklist-card ul li::before {
+            content: "☐";
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            color: var(--primary);
+            font-size: 1.4rem;
+            line-height: 1;
+        }
+
+        .checklist-card.aftercare ul li::before {
+            color: var(--rust-orange);
+        }
+
+        /* Pest-specific section */
+        .pest-prep-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .pest-prep-card {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            padding: 1.75rem;
+            transition: all 0.3s;
+        }
+
+        .pest-prep-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .pest-prep-card h3 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .pest-prep-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .pest-prep-card ul li {
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+            font-size: 0.9rem;
+            color: var(--on-surface-variant);
+        }
+
+        .pest-prep-card ul li::before {
+            content: "•";
+            color: var(--rust-orange);
+            position: absolute;
+            left: 0;
+            font-weight: 700;
+        }
+
+        /* Download cards */
+        .download-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .download-card {
+            background: white;
+            border: 1px solid var(--outline-variant);
+            padding: 1.25rem;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            transition: all 0.2s;
+        }
+
+        .download-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .download-icon {
+            width: 36px;
+            height: 36px;
+            stroke: var(--rust-orange);
+            stroke-width: 1.75;
+            fill: none;
+            flex-shrink: 0;
+        }
+
+        .download-card .label {
+            font-family: 'Anton', sans-serif;
+            color: var(--primary);
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        .download-card .size {
+            font-size: 0.8rem;
+            color: var(--on-surface-variant);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html"><img src="Logos/Allied Pest_White Logo_Long.png" alt="Allied Pest Control Logo"></a>
+                </div>
+                <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+                <label for="nav-toggle" class="hamburger" aria-hidden="true">&#9776;</label>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="has-submenu">
+                        <a href="residential.html">Residential</a>
+                        <ul class="submenu">
+                            <li><a href="residential.html">Overview</a></li>
+                            <li><a href="pest-ants.html">Ant Control</a></li>
+                            <li><a href="pest-spiders.html">Spider Control</a></li>
+                            <li><a href="pest-cockroaches.html">Cockroach Control</a></li>
+                            <li><a href="pest-rodents.html">Rodent Control</a></li>
+                            <li><a href="pest-fleas-ticks.html">Fleas &amp; Ticks</a></li>
+                            <li><a href="pest-bed-bugs.html">Bed Bug Treatment</a></li>
+                            <li><a href="pest-stinging-insects.html">Stinging Insects</a></li>
+                            <li><a href="residential-service-plans.html">Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="commercial.html">Commercial</a>
+                        <ul class="submenu">
+                            <li><a href="commercial.html">Overview</a></li>
+                            <li><a href="commercial-property-management.html">Property Management</a></li>
+                            <li><a href="commercial-restaurants.html">Restaurants &amp; Food Service</a></li>
+                            <li><a href="commercial-warehouses.html">Warehouses &amp; Manufacturing</a></li>
+                            <li><a href="commercial-hotels.html">Hotels &amp; Hospitality</a></li>
+                            <li><a href="commercial-offices.html">Offices &amp; Retail</a></li>
+                            <li><a href="commercial-service-plans.html">Custom Service Plans</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="about.html">About</a>
+                        <ul class="submenu">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="team.html">Meet the Team</a></li>
+                            <li><a href="service-areas.html">Service Areas</a></li>
+                            <li><a href="certifications.html">Licenses &amp; Certifications</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="resources.html" class="active" aria-current="page">Resources</a>
+                        <ul class="submenu">
+                            <li><a href="resources-blog.html">Blog &amp; Tips</a></li>
+                            <li><a href="resources-faqs.html">FAQs</a></li>
+                            <li><a href="resources-prep.html" class="active">Prep &amp; Aftercare Guides</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="contact.html">Contact</a>
+                        <ul class="submenu">
+                            <li><a href="contact.html">Request a Free Quote</a></li>
+                            <li><a href="contact.html#schedule">Schedule Service</a></li>
+                            <li><a href="contact.html#location">Office Location &amp; Hours</a></li>
+                        </ul>
+                    </li>
+                    <li class="mobile-cta"><a href="contact.html">Request Quote &rarr;</a></li>
+                </ul>
+                <a href="contact.html" class="btn-primary shield-motif nav-cta">Request Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: linear-gradient(rgba(10, 38, 41, 0.78), rgba(10, 38, 41, 0.78)), url('assets/images/pre-and-aftercare-guide.jpg');">
+        <div class="container">
+            <p class="accent-text">Resources</p>
+            <h1>Service Prep &amp; Aftercare Guides</h1>
+            <p>A few simple steps before and after your treatment make a huge difference in results. Here's everything you need to know.</p>
+        </div>
+    </section>
+
+    <section class="content-section marble-bg">
+        <div class="container">
+            <div class="grid-2">
+                <div>
+                    <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1.5rem;">Preparation Pays Off.</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">A pest treatment is only as effective as the environment you treat. By following our prep checklist, you maximize product contact, reduce reapplications, and get faster results — which means a pest-free home, faster.</p>
+                    <p style="font-weight: 700; margin-bottom: 2rem;">Don't worry — most prep takes less than 30 minutes.</p>
+                    <a href="contact.html" class="btn-primary shield-motif">Schedule a Service</a>
+                </div>
+                <div>
+                    <div class="feature-card shield-motif">
+                        <span class="chip">Heads Up</span>
+                        <h3 style="color: var(--primary); margin-bottom: 1rem;">Specific Treatments Have Specific Prep</h3>
+                        <p>The general checklists below cover most service visits. For bed bugs, cockroaches, and full interior fogging, scroll down to the pest-specific prep section for additional steps.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background-color: var(--surface-container-low);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">General Checklists</h2>
+            <p style="text-align: center; font-family: 'Kreon', serif; margin-bottom: 1rem;">For most standard residential treatments.</p>
+
+            <div class="checklist-grid">
+                <div class="checklist-card shield-motif">
+                    <h3>Before Your Visit</h3>
+                    <p class="subtitle">A 15–30 minute prep that maximizes treatment effectiveness.</p>
+                    <ul>
+                        <li>Sweep and vacuum floors, especially along walls and baseboards.</li>
+                        <li>Wipe down kitchen counters and remove crumbs/food residue.</li>
+                        <li>Take out the trash and clean the trash bin.</li>
+                        <li>Move pet food bowls and water bowls off the floor.</li>
+                        <li>Cover or remove fish tanks (and turn off their air pumps).</li>
+                        <li>Clear under sinks — these are common interior treatment zones.</li>
+                        <li>Pull furniture 6 inches away from exterior walls if possible.</li>
+                        <li>Pick up clutter from floors so technicians can access edges.</li>
+                        <li>Confirm an adult will be home to provide access (interior visits).</li>
+                        <li>Note any pest sightings — location, time of day, frequency.</li>
+                    </ul>
+                </div>
+
+                <div class="checklist-card aftercare shield-motif">
+                    <h3>After Your Visit</h3>
+                    <p class="subtitle">Get the most out of every treatment with these aftercare tips.</p>
+                    <ul>
+                        <li>Wait at least 30 minutes (or until surfaces are dry) before re-entering treated rooms.</li>
+                        <li>Don't sweep or mop treated baseboards for 7–14 days — it removes the residual.</li>
+                        <li>Expect to see <em>more</em> pest activity for 1–3 days as they're flushed out. This is normal.</li>
+                        <li>Don't squish bait-eating pests — they're carrying treatment back to the colony.</li>
+                        <li>Re-bag any food left out and store snacks in sealed containers.</li>
+                        <li>Keep pets out of treated areas until they've dried (typically 30 minutes).</li>
+                        <li>Note any continued activity — location and pest type — for your follow-up visit.</li>
+                        <li>Call us anytime between visits if pests persist. Re-treatments are free on recurring plans.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">Pest-Specific Prep</h2>
+            <p style="text-align: center; font-family: 'Kreon', serif; margin-bottom: 1rem;">Some pests need extra prep — here's what to do.</p>
+
+            <div class="pest-prep-grid">
+                <div class="pest-prep-card shield-motif">
+                    <h3>Bed Bug Treatment</h3>
+                    <ul>
+                        <li>Wash all bedding, curtains, and clothes from affected rooms in hot water; dry on high heat.</li>
+                        <li>Bag dried items in clean trash bags and seal until treatment is complete.</li>
+                        <li>Vacuum mattresses, box springs, and carpet edges thoroughly.</li>
+                        <li>Empty the vacuum into an outdoor trash bin immediately.</li>
+                        <li>Remove all items from under beds and clear bedside tables.</li>
+                        <li>Plan to vacate the home for 4 hours during heat treatment.</li>
+                    </ul>
+                </div>
+
+                <div class="pest-prep-card shield-motif">
+                    <h3>German Cockroaches</h3>
+                    <ul>
+                        <li>Empty cabinets near the kitchen sink and stove (we'll treat hinges and tracks).</li>
+                        <li>Move appliances away from walls if possible (refrigerator, stove).</li>
+                        <li>Do <strong>not</strong> spray DIY products before our visit — it scatters the colony.</li>
+                        <li>Don't clean treated areas for 14 days; we use bait-based treatments that need to remain.</li>
+                        <li>Expect a 2–3 week timeline for full population collapse.</li>
+                    </ul>
+                </div>
+
+                <div class="pest-prep-card shield-motif">
+                    <h3>Flea Treatment</h3>
+                    <ul>
+                        <li>Vacuum all carpets, rugs, and upholstery thoroughly the day of treatment.</li>
+                        <li>Wash all pet bedding and human bedding in hot water.</li>
+                        <li>Schedule a flea treatment for your pets (vet) within 48 hours of our service.</li>
+                        <li>Plan to vacate the home for 4 hours after treatment.</li>
+                        <li>Keep vacuuming daily for 2 weeks post-treatment to disrupt the flea life cycle.</li>
+                    </ul>
+                </div>
+
+                <div class="pest-prep-card shield-motif">
+                    <h3>Rodent Service</h3>
+                    <ul>
+                        <li>Identify and note any active activity zones (droppings, gnaw marks).</li>
+                        <li>Secure pet food in metal/glass containers — not plastic bins.</li>
+                        <li>Don't move existing bait stations our technician has placed.</li>
+                        <li>Keep an eye out for points of entry (gaps under doors, vents) and let your tech know.</li>
+                    </ul>
+                </div>
+
+                <div class="pest-prep-card shield-motif">
+                    <h3>Stinging Insects</h3>
+                    <ul>
+                        <li>Identify the nest location — note approximate height and accessibility.</li>
+                        <li>Stay away from the nest area for 24 hours after treatment.</li>
+                        <li>Keep pets and children indoors during and immediately after service.</li>
+                        <li>The nest will be removed during a follow-up visit (24–48 hours later) once activity has stopped.</li>
+                    </ul>
+                </div>
+
+                <div class="pest-prep-card shield-motif">
+                    <h3>Full Interior Fogging</h3>
+                    <ul>
+                        <li>Cover or remove all food, dishes, and food-prep surfaces.</li>
+                        <li>Cover or remove pet bowls, toys, and bedding.</li>
+                        <li>Plan to vacate the home (including pets) for 4 hours.</li>
+                        <li>Open all interior doors and cabinets so fog can disperse evenly.</li>
+                        <li>Ventilate the home for 30 minutes before re-entry.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background-color: var(--surface-container-low);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">Printable Checklists</h2>
+            <p style="text-align: center; font-family: 'Kreon', serif; margin-bottom: 1rem;">Download a copy for your fridge or service binder.</p>
+
+            <div class="download-row">
+                <a href="#" class="download-card shield-motif">
+                    <svg class="download-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <div>
+                        <div class="label">General Prep PDF</div>
+                        <div class="size">2 pages · 180 KB</div>
+                    </div>
+                </a>
+                <a href="#" class="download-card shield-motif">
+                    <svg class="download-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <div>
+                        <div class="label">Bed Bug Prep PDF</div>
+                        <div class="size">3 pages · 220 KB</div>
+                    </div>
+                </a>
+                <a href="#" class="download-card shield-motif">
+                    <svg class="download-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <div>
+                        <div class="label">Roach Prep PDF</div>
+                        <div class="size">2 pages · 195 KB</div>
+                    </div>
+                </a>
+                <a href="#" class="download-card shield-motif">
+                    <svg class="download-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <div>
+                        <div class="label">Flea Prep PDF</div>
+                        <div class="size">2 pages · 190 KB</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-strip">
+        <div class="container">
+            <h2>Ready For Service?</h2>
+            <div class="cta-btns">
+                <a href="contact.html" class="btn-primary shield-motif">Schedule a Treatment</a>
+                <a href="resources.html" class="btn-secondary shield-motif">Back to Resources</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="Logos/Allied Pest_White Logo_Stacked_01.png" alt="Logo" style="height: 80px; margin-bottom: 1rem;">
+                    <p style="font-size: 0.8rem; color: #aaa;">© 2026 Allied Pest Control. All rights reserved. Professional, reliable, and established.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="residential.html">Residential Services</a></li>
+                        <li><a href="commercial.html">Commercial Services</a></li>
+                        <li><a href="about.html">About Our Roots</a></li>
+                        <li><a href="service-areas.html">Service Areas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources-blog.html">Pest Control Tips</a></li>
+                        <li><a href="resources-faqs.html">FAQs</a></li>
+                        <li><a href="resources-prep.html">Prep Guides</a></li>
+                        <li><a href="#">Customer Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>About Allied</h4>
+                    <ul>
+                        <li><a href="team.html">Meet the Team</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Request a Quote</a></li>
+                        <li><a href="contact.html">Office Hours</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="main.js"></script>
+</body>
+</html>
