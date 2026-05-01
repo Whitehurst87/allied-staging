@@ -109,7 +109,8 @@ h1, h2, h3, .btn-primary {
             justify-content: center;
         }
 
-        @media (max-width: 768px) {
+        /* Hamburger nav engages at 900px (matches base style.css). */
+        @media (max-width: 900px) {
             .hamburger { display: block; }
             .nav-cta { display: none; }
             .mobile-cta { display: list-item; }
@@ -128,6 +129,11 @@ h1, h2, h3, .btn-primary {
                 box-shadow: 0 4px 6px rgba(0,0,0,0.15);
             }
             #nav-toggle:checked ~ .nav-links { display: flex; }
+        }
+
+        @media (max-width: 768px) {
             .grid-2 { grid-template-columns: 1fr; }
             .cta-btns { flex-direction: column; align-items: center; }
         }
+
+

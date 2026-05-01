@@ -1,0 +1,14 @@
+# Documentation / planning files (kept locally, not pushed)
+*.md
+
+# Scripts (kept locally, not pushed)
+*.py
+
+# Accidentally-committed Cline session data
+~/
+.cline/
+
+# Misc local/temp files
+out.txt
+Thumbs.db
+.DS_Store

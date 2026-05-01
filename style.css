@@ -168,9 +168,23 @@
             padding-bottom: 0.85rem;
         }
 
-        /* Mobile: stack submenu inline */
-        @media (max-width: 768px) {
+        /* Tablet refinement: tighten nav between ~900–1100px so items
+           don't feel cramped against the logo and CTA. */
+        @media (min-width: 901px) and (max-width: 1100px) {
+            header { padding: 0.75rem 0; }
+            .logo img { height: 48px; }
+            .nav-links { gap: 1rem; }
+            .nav-links a { font-size: 1rem; }
+            .nav-cta {
+                padding: 0.6rem 1.1rem;
+                font-size: 1rem;
+            }
+        }
+
+        /* Mobile/tablet: stack submenu inline (matches hamburger breakpoint) */
+        @media (max-width: 900px) {
             .submenu {
+
                 position: static;
                 display: none;
                 background: rgba(0, 0, 0, 0.18);
@@ -451,7 +465,9 @@
         }
         .mobile-cta { display: none; }
 
-        @media (max-width: 768px) {
+        /* Hamburger nav engages at 900px so the desktop bar never gets
+           cramped between ~770–1040px. */
+        @media (max-width: 900px) {
             .hamburger { display: block; }
             .nav-cta { display: none; }
             .mobile-cta { display: list-item; }
@@ -470,6 +486,9 @@
                 box-shadow: 0 4px 6px rgba(0,0,0,0.15);
             }
             #nav-toggle:checked ~ .nav-links { display: flex; }
+        }
+
+        @media (max-width: 768px) {
             .hero h1 {
                 font-size: 2.5rem;
             }
@@ -478,4 +497,21 @@
                 margin-top: 1rem;
                 display: block;
             }
+            /* Equalize hero buttons on mobile */
+            .hero-btns {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            .hero-btns .btn-primary,
+            .hero-btns .btn-secondary {
+                width: 100%;
+                max-width: 320px;
+                margin: 0;
+                text-align: center;
+                box-sizing: border-box;
+            }
         }
+
+
