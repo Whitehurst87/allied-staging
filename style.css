@@ -489,6 +489,10 @@
         }
 
         @media (max-width: 768px) {
+            .hero {
+                background-position: 65% center;
+                padding: 6rem 0;
+            }
             .hero h1 {
                 font-size: 2.5rem;
             }
@@ -511,6 +515,12 @@
                 margin: 0;
                 text-align: center;
                 box-sizing: border-box;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                background-position: 70% center;
             }
         }
 
