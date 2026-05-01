@@ -490,7 +490,7 @@
 
         @media (max-width: 768px) {
             .hero {
-                background-position: 65% center;
+                background-position: 85% center;
                 padding: 6rem 0;
             }
             .hero h1 {
@@ -520,7 +520,7 @@
 
         @media (max-width: 480px) {
             .hero {
-                background-position: 70% center;
+                background-position: 85% center;
             }
         }
 
